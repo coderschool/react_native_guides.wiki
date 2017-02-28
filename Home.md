@@ -11,7 +11,7 @@ Ever been **frustrated finding information on outdated one-off blog posts and tu
 ## Getting Started
 
 * [[Setting Up Your Environment|http://facebook.github.io/react-native/releases/0.41/docs/getting-started.html|]] This material is includes how to setup Environment from macOS, Linux and Window
-* [[Setting Up Your Editor|https://nuclide.io/docs/quick-start/getting-started/#installation]] Nuclide is the IDE that Facebook uses internally for React Native development. The killer feature of Nuclide is its debugging ability or there are many kind of Editors were worked well with React Native [[More|https://www.icicletech.com/blog/top-10-editors-for-react-native]]
+* [[Setting Up Your Editor|https://nuclide.io/docs/quick-start/getting-started/#installation]] Nuclide is the IDE that Facebook uses internally for React Native development. The killer feature of Nuclide is its debugging ability or there are many kind of Editors that worked well with React Native [[more|https://www.icicletech.com/blog/top-10-editors-for-react-native]]
 * [[Starting a new Express Project|https://github.com/coderschool/react_native_guides/wiki/Starting-a-new-Express-Project]]
 
 * [[For reference, development tools|http://facebook.github.io/react-native/releases/0.41/docs/more-resources.html#development-tools]]
