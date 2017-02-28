@@ -15,6 +15,4 @@ If everything is set up correctly, you should see your new app running in your A
 
 You should see your new app running in the iOS Simulator shortly.
 
-Starting a new Express Project
-
-![Test](init_project_success.png)
+![](init_project_success.png)
