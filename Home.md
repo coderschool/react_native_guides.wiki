@@ -10,7 +10,7 @@ Ever been **frustrated finding information on outdated one-off blog posts and tu
 
 ## Getting Started
 
-* [[Setting Up Your Environment|https://github.com/coderschool/react_native_guides/wiki/Getting-Started-with-React-Native|]]
+* [[Setting Up Your Environment|http://facebook.github.io/react-native/releases/0.41/docs/getting-started.html|]] This material is includes how to setup Environment from macOS, Linux and Window
 * [[Starting a new Express Project|http://facebook.github.io/react-native/releases/0.41/docs/getting-started.html#testing-your-react-native-installation]]
 
 ## Runtime
