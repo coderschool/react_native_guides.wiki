@@ -8,5 +8,5 @@ Thanks to CodePath original content authors for helping us put together this use
 
 * **Android Installation** - If you have never done Android development, first setup your Android environment by following these [Android Setup Slides](https://docs.google.com/presentation/d/1iD0sMc-qIG80yZ1AQfDU5nxSAl3Xe4nx-2W_g9yzMSM/htmlpresent)
 * **iOS Installation** - If you have never done iOS development, first setup your iOS environment by following these [iOS Setup Guide from CodePath](https://guides.codepath.com/ios/Setup)
-* **React Native Installation**: [Facebook Getting Started](http://facebook.github.io/react-native/releases/0.41/docs/getting-started.html)
+* **React Native Installation** - [Facebook Getting Started](http://facebook.github.io/react-native/releases/0.41/docs/getting-started.html)
 
